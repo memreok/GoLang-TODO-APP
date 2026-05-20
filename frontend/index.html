@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/icon.png" type="image/x-icon">
+    <title>TO-DO APP - Yavuzlar</title>
+</head>
+<body id="bg">
+
+    <div id="auth-container" class="auth-overlay">
+        <div class="auth-box">
+            <h2 id="auth-title">Yavuzlar To-Do Giriş</h2>
+            <form id="auth-form">
+                <input type="text" id="username" placeholder="Kullanıcı Adı" required>
+                <input type="password" id="password" placeholder="Şifre" required>
+                <button type="submit" id="auth-submit-btn">Giriş Yap</button>
+            </form>
+            <p id="auth-toggle-text">Hesabın yok mu? <a href="#" id="auth-toggle-link">Kayıt Ol</a></p>
+        </div>
+    </div>
+
+    <button id="logoutBtn" class="logout-btn" style="display: none;">Çıkış Yap</button>
+
+    <div id="app-container" style="display: none;">
+        <div class="header-container">
+            <div><a href="https://yavuzlar.org" target="_blank"><img width="300px" height="75px" src="./images/navbar-logo.png" alt="logo"></a></div>
+            <div><a href="/"><h1>TO-DO APP</h1></a></div>
+            <div class="search-box">
+                <input type="search" name="search" id="search" placeholder="Search">
+                <button type="submit" id="searchBtn"></button>
+            </div>
+            <div class="text-div"><a href="http://docs.yavuzlar.org" target="_blank">Blog - Yavuzlar</a></div>
+        </div>
+
+        <div class="body-container">
+            <div>
+                <h2>DO <button id="addBtn"></button> </h2>
+                <ul id="list-to"></ul>
+            </div>
+            <div>
+                <h2>DOING</h2>
+                <ul id="list-doing"></ul>
+            </div>
+            <div>
+                <h2>DONE</h2>
+                <ul id="list-done"></ul>
+            </div>
+        </div>
+
+        <div class="footer-container">
+            <div></div>
+            <div>
+                <a href="https://yavuzlar.org" target="_blank"><img src="images/footer-logo.png" alt="logo"></a>
+                <a href="https://sibervatan.org" target="_blank"><img src="images/sibervatan_beyaz.png" alt="sibervatan_beyaz"></a>
+            </div>
+            <div></div>
+        </div>
+    </div>
+    
+    <script src="scripts/main.js"></script> 
+</body>
+</html>
